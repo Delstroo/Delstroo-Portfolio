@@ -1,489 +1,330 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Delstun McCray // Adaptive Portfolio</title>
-    <!-- Load Tailwind CSS from CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts - Inter & Space Mono for Cyberpunk, Roboto Mono & Montserrat for Normal -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Mono:wght@400;700&family=Orbitron:wght@700;800;900&family=IBM+Plex+Mono:wght@400;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
-    <!-- Link to your external CSS file -->
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delstun McCray</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body class="normal-theme"> <!-- Default theme class on body, will be overwritten by JS -->
+<body>
+<!-- ══ NAV ══ -->
+<nav id="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">Delstun McCray</div>
+    <ul class="nav-links">
+      <li><a href="#summary">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
 
-    <!-- Theme Toggle Lever - Visible by default now, handles theme switching -->
-    <div id="themeToggleContainer" class="fixed bottom-4 right-4 z-50">
-        <button id="themeToggle" class="bg-gray-800 text-white p-3 rounded-full shadow-lg flex items-center justify-center space-x-2 transition-all duration-300 ease-in-out hover:scale-110 border-2 border-gray-600">
-            <span id="toggleIcon" class="text-3xl">🏠</span>
-            <span id="toggleText" class="font-mono text-sm">CYBERPUNK_MODE</span>
-        </button>
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <canvas id="aurora-canvas"></canvas>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Las Vegas, NV &nbsp;&middot;&nbsp; Open to opportunities</p>
+    <h1 class="hero-name">
+      <span class="line1">DELSTUN</span>
+      <span class="line2">MCCRAY</span>
+    </h1>
+    <p class="hero-sub">
+      <span class="hl">Data Center Ops</span> at AWS &middot;
+      <span class="hl">IT&nbsp;Technical&nbsp;Lead</span> &middot;
+      <span class="hl">iOS&nbsp;Developer</span>
+    </p>
+    <div class="hero-cta">
+      <a href="#experience" class="btn btn-filled">View Experience</a>
+      <a href="#contact" class="btn btn-outline">Get in Touch</a>
     </div>
+  </div>
+  <div class="scroll-down">
+    <span>Scroll</span>
+    <div class="chevron"></div>
+  </div>
+</section>
 
-    <!-- Header Section -->
-    <header id="mainHeader" class="bg-medium-var text-primary-var p-4 shadow-lg fixed w-full z-10 top-0 border-b-2 border-main-accent-var">
-        <nav class="container mx-auto flex justify-between items-center px-4">
-            <!-- Logo or Name -->
-            <a href="#hero" class="text-2xl font-extrabold text-main-accent-var hover:text-secondary-accent-var transition duration-300 ease-in-out font-heading" id="header-logo" data-normal-text="[DELSTUN.M]" data-cyber-text="//DELSTUN.M" data-minimalist-text="DELSTUN.M">
-                [DELSTUN.M]
-            </a>
-            <!-- Navigation Links -->
-            <ul class="flex space-x-6">
-                <li><a href="#about" class="text-secondary-var hover:text-main-accent-var transition duration-300 ease-in-out font-mono" data-normal-text="About" data-cyber-text="ABOUT_ME" data-minimalist-text="About">About</a></li>
-                <li><a href="#certificates" class="text-secondary-var hover:text-main-accent-var transition duration-300 ease-in-out font-mono" data-normal-text="Certificates" data-cyber-text="CERT_LOGS" data-minimalist-text="Certificates">Certificates</a></li>
-                <li><a href="#projects" class="text-secondary-var hover:text-main-accent-var transition duration-300 ease-in-out font-mono" data-normal-text="Projects" data-cyber-text="PROJECT_FILES" data-minimalist-text="Projects">Projects</a></li>
-                <li><a href="#experience" class="text-secondary-var hover:text-main-accent-var transition duration-300 ease-in-out font-mono" data-normal-text="Experience" data-cyber-text="EXPERIENCE_REC" data-minimalist-text="Experience">Experience</a></li>
-                <li><a href="#blog" class="text-secondary-var hover:text-main-accent-var transition duration-300 ease-in-out font-mono" data-normal-text="Insights" data-cyber-text="INSIGHT_STREAM" data-minimalist-text="Insights">Insights</a></li>
-                <li><a href="#contact" class="text-secondary-var hover:text-main-accent-var transition duration-300 ease-in-out font-mono" data-normal-text="Contact" data-cyber-text="INITIATE_CONTACT" data-minimalist-text="Contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<!-- ══ SUMMARY ══ -->
+<section id="summary">
+  <div class="container">
+    <div class="summary-inner">
+      <div class="reveal">
+        <h2 class="summary-headline">
+          Built for<br>
+          the hard<br>
+          <em>problems.</em>
+        </h2>
+      </div>
+      <div class="summary-body reveal" style="transition-delay:.12s">
+        <p>Operations and infrastructure technician with hands-on experience in <strong>AWS Machine Learning Zone (MLZ)</strong> data centers, IT leadership, and software engineering.</p>
+        <p>Experienced in keeping <strong>liquid-cooled compute clusters</strong> running smoothly, leading multi-site network rollouts, and writing scripts that eliminate hours of repetitive work.</p>
+        <p>Focused on practical security, <strong>fast troubleshooting</strong>, and clear communication with both engineers and non-technical teams.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- Main Content Sections - Visible by default -->
-    <main id="mainContent">
-        <!-- Hero Section -->
-        <section id="hero" class="relative h-screen flex flex-col items-center justify-center bg-gradient-to-br from-dark-var to-medium-var text-primary-var text-center p-4 overflow-hidden">
-            <div class="absolute inset-0 digital-grid-bg opacity-30 animate-pan-bg"></div>
-            <div class="relative z-10 max-w-6xl mx-auto">
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold leading-tight mb-4 text-transparent bg-clip-text bg-gradient-to-r from-main-accent-var to-secondary-accent-var drop-shadow-lg theme-text-main" id="hero-title">
-                    <span id="h1-dynamic-content"></span>
-                </h1>
-                <p class="text-xl md:text-2xl lg:text-3xl text-secondary-var mb-8 max-w-4xl mx-auto animate-fade-in-up font-mono" id="hero-subtitle">
-                    > A <span class="font-bold text-main-accent-var theme-text-main" id="subtitle-span-1">Cybersecurity Specialist</span> && <span class="font-bold text-secondary-accent-var theme-text-secondary-accent" id="subtitle-span-2">iOS Developer</span>
-                    <br class="hidden sm:block">> Building <span class="text-highlight-var" id="subtitle-span-3">secure</span> && <span class="text-highlight-var" id="subtitle-span-4">innovative</span> digital experiences.
-                </p>
-                <a href="#projects" class="theme-btn font-mono" id="hero-button" data-normal-text="ACCESS PORTFOLIO" data-cyber-text="ACCESS_PORTFOLIO_SYSTEM" data-minimalist-text="View Portfolio">
-                    ACCESS PORTFOLIO <span aria-hidden="true">_</span>
-                    <span aria-hidden="true" class="theme-btn__tag" id="hero-button-tag">V1.0</span>
-                </a>
-            </div>
-        </section>
+<!-- ══ STATS ══ -->
+<section id="stats">
+  <div class="container">
+    <div class="stats-row reveal">
+      <div class="stat">
+        <div class="stat-n gradient-text" data-count="5" data-suffix="+">0</div>
+        <div class="stat-l">Certifications</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n gradient-text" data-count="4" data-suffix="+">0</div>
+        <div class="stat-l">Years in Tech</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n gradient-text" data-count="200" data-suffix="+">0</div>
+        <div class="stat-l">Endpoints Deployed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n gradient-text" data-count="40" data-suffix="%">0</div>
+        <div class="stat-l">Crash Rate Reduction</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <!-- About Section -->
-        <section id="about" class="py-20 bg-medium-var text-primary-var text-center px-4 border-t-2 border-main-accent-var relative overflow-hidden">
-            <div class="absolute inset-0 opacity-10 about-overlay-bg"></div>
-            <div class="container mx-auto max-w-6xl relative z-10">
-                <h2 class="text-4xl md:text-5xl font-bold mb-12 text-main-accent-var theme-text-main font-heading" id="about-heading" data-normal-text="About Me" data-cyber-text="ABOUT // DELSTUN" data-minimalist-text="About Me">About Me</h2>
-                <div class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-12 mb-12">
-                    <div class="flex-shrink-0 relative">
-                        <img src="https://placehold.co/250x250/2d3748/a0aec0?text=Profile" alt="Profile Picture" class="w-60 h-60 rounded-full object-cover border-4 border-main-accent-var shadow-xl transform hover:scale-105 transition duration-300 ease-in-out theme-border-main" id="profile-img">
-                        <div class="absolute inset-0 rounded-full border-4 border-transparent animate-spin-slow-border" style="box-shadow: var(--profile-glow-shadow);" id="profile-glow-border"></div>
-                    </div>
-                    <div class="text-left md:w-2/3">
-                        <p class="text-lg leading-relaxed text-primary-var mb-4 font-mono" id="about-text">
-                            > Recent graduate of the Cybersecurity program at Davis Technical College. Results-driven Cybersecurity
-                            Specialist with a strong foundation in network security, risk assessment, and threat mitigation. Proven track
-                            record of safeguarding digital assets and ensuring compliance with industry standards. Adept at implementing
-                            security protocols, conducting vulnerability assessments, and responding to security incidents with precision
-                            and efficiency. Passionate about staying ahead of evolving cyber threats and delivering robust security solutions
-                            that align with business goals.
-                        </p>
-                    </div>
-                </div>
+<!-- ══ EXPERIENCE ══ -->
+<section id="experience">
+  <div class="container">
+    <div class="exp-header reveal">
+      <p class="section-eyebrow">Experience</p>
+      <h2 class="section-hed">Where I&rsquo;ve<br>made an impact.</h2>
+    </div>
+    <div class="exp-list">
 
-                <hr class="border-t-2 border-secondary-accent-var my-12">
+      <div class="exp-item reveal" style="transition-delay:.06s">
+        <div class="exp-meta">
+          <div class="exp-logo-wrap"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="Amazon Web Services"></div>
+          <span class="exp-date">Jun 2026 &mdash; Present</span>
+          <div class="exp-co">Amazon Web Services</div>
+          <span class="exp-badge badge-current">Current</span>
+        </div>
+        <div>
+          <div class="exp-role">Data Center Operations Technician III</div>
+          <ul class="exp-bullets">
+            <li>Keep high-density, liquid-cooled server infrastructure running inside a Machine Learning Zone (MLZ), handling self-escalations across a small site team.</li>
+            <li>Work through break/fix and maintenance tickets within tight SLA windows &mdash; DIMMs, GPUs, optics/transceivers, PSUs, PDUs.</li>
+            <li>Build custom JavaScript (Tampermonkey) scripts to pull and format internal ticketing data into cleaner views, making daily triage much faster.</li>
+            <li>Track and audit hardware components and media drives to keep rack layouts accurate and compliant.</li>
+          </ul>
+        </div>
+      </div>
 
-                <!-- Education Subsection -->
-                <div class="text-left mb-12">
-                    <h3 class="text-3xl font-bold mb-6 text-secondary-accent-var theme-text-secondary-accent font-heading" id="education-heading" data-normal-text="Education //" data-cyber-text="EDUCATION // LOGS" data-minimalist-text="Education">Education //</h3>
-                    <div class="bg-light-var rounded-xl shadow-lg p-6 border-2 border-main-accent-var animate-on-scroll" data-animate-section="education">
-                        <p class="text-lg font-semibold text-main-accent-var font-heading" id="education-title" data-normal-text="Davis Technical College" data-cyber-text="DAVIS_TECHNICAL_COLLEGE" data-minimalist-text="Davis Technical College">Davis Technical College</p>
-                        <p class="text-md text-secondary-var font-mono" id="education-details-1" data-normal-text="Cybersecurity | Kaysville, Utah | 08/2024 - 04/2025" data-cyber-text="CYBERSECURITY | KAYSVILLE, UTAH | 08/2024 - 04/2025" data-minimalist-text="Cybersecurity | 2024-2025">Cybersecurity | Kaysville, Utah | 08/2024 - 04/2025</p>
-                        <p class="text-md text-secondary-var font-mono" id="education-details-2" data-normal-text="GPA: 3.86" data-cyber-text="GPA: 3.86" data-minimalist-text="GPA: 3.86">GPA: 3.86</p>
-                        <ul class="list-disc list-inside text-secondary-var text-sm mt-2 font-mono ml-4" id="education-list">
-                            <li data-normal-text="Member, National Technical Honor Society" data-cyber-text="MEMBER, NATIONAL_TECHNICAL_HONOR_SOCIETY" data-minimalist-text="National Technical Honor Society Member">Member, National Technical Honor Society</li>
-                            <li data-normal-text="Student Mentor" data-cyber-text="STUDENT_MENTOR" data-minimalist-text="Student Mentor">Student Mentor</li>
-                        </ul>
-                    </div>
-                </div>
+      <div class="exp-item reveal" style="transition-delay:.1s">
+        <div class="exp-meta">
+          <div class="exp-logo-wrap"><img src="https://images.squarespace-cdn.com/content/v1/5d25271176665b00017c9d5a/1562715947045-SICKQ7WA9ZSUDP0WCB5L/JBE+Logo+Color.png" alt="JBE Systems"></div>
+          <span class="exp-date">Aug 2025 &mdash; Apr 2026</span>
+          <div class="exp-co">JBE Systems</div>
+          <span class="exp-badge badge-past">Previous</span>
+        </div>
+        <div>
+          <div class="exp-role">IT Tech Lead</div>
+          <ul class="exp-bullets">
+            <li>Led endpoint management, network setups, and escalated support across 15+ SMB client environments.</li>
+            <li>Deployed and maintained 200+ workstations and servers using Datto RMM for proactive monitoring and automated fixes before users noticed downtime.</li>
+            <li>Set up and managed Cisco Meraki switches, firewalls, and WAPs across multiple sites &mdash; fast, segmented, secure.</li>
+            <li>Wrote PowerShell scripts to automate system health checks and patch rollouts, cutting manual maintenance time by ~30%.</li>
+          </ul>
+        </div>
+      </div>
 
-                <hr class="border-t-2 border-secondary-accent-var my-12">
+      <div class="exp-item reveal" style="transition-delay:.14s">
+        <div class="exp-meta">
+          <span class="exp-date">Feb 2025 &mdash; Aug 2025</span>
+          <div class="exp-co">Contract</div>
+          <span class="exp-badge badge-past">Previous</span>
+        </div>
+        <div>
+          <div class="exp-role">Freelance IT Technician</div>
+          <ul class="exp-bullets">
+            <li>Built custom workstations, local servers, and networking gear from scratch for small businesses and home offices.</li>
+            <li>Wired small-office networks with structured physical cabling, Wi-Fi optimization, and custom firewall rules.</li>
+            <li>Handled full data migrations, automated backup setups, and disaster recovery fixes for older systems.</li>
+          </ul>
+        </div>
+      </div>
 
-                <!-- Skills Subsection -->
-                <div class="text-left">
-                    <h3 class="text-3xl font-bold mb-6 text-secondary-accent-var theme-text-secondary-accent font-heading" id="skills-heading" data-normal-text="Skills //" data-cyber-text="SKILLS // MATRIX" data-minimalist-text="Skills">Skills //</h3>
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        <!-- Technical Skills -->
-                        <div class="bg-light-var rounded-xl shadow-lg p-6 border-2 border-main-accent-var animate-on-scroll" data-animate-section="skills">
-                            <h4 class="text-xl font-bold mb-4 text-main-accent-var font-heading" id="tech-skills-heading" data-normal-text="Technical Skills" data-cyber-text="TECHNICAL_PROWESS" data-minimalist-text="Technical Skills">Technical Skills</h4>
-                            <ul class="list-disc list-inside text-primary-var font-mono space-y-2 ml-4" id="tech-skills-list">
-                                <li data-normal-text="Threat Analysis" data-cyber-text="THREAT_ANALYSIS" data-minimalist-text="Threat Analysis">Threat Analysis</li>
-                                <li data-normal-text="Vulnerability Assessments" data-cyber-text="VULNERABILITY_ASSESSMENTS" data-minimalist-text="Vulnerability Assessments">Vulnerability Assessments</li>
-                                <li data-normal-text="Network Security" data-cyber-text="NETWORK_SECURITY_PROTOCOLS" data-minimalist-text="Network Security">Network Security</li>
-                                <li data-normal-text="Security Monitoring" data-cyber-text="SECURITY_MONITORING_SYSTEMS" data-minimalist-text="Security Monitoring">Security Monitoring</li>
-                                <li data-normal-text="Hardware Installation" data-cyber-text="HARDWARE_INSTALLATION_INFRA" data-minimalist-text="Hardware Installation">Hardware Installation</li>
-                                <li data-normal-text="System Troubleshooting" data-cyber-text="SYSTEM_TROUBLESHOOTING_LOGIC" data-minimalist-text="System Troubleshooting">System Troubleshooting</li>
-                                <li data-normal-text="Technical Writing & Documentation" data-cyber-text="TECHNICAL_WRITING_&_DOC_GEN" data-minimalist-text="Technical Writing & Documentation">Technical Writing & Documentation</li>
-                            </ul>
-                        </div>
-                        <!-- Soft Skills -->
-                        <div class="bg-light-var rounded-xl shadow-lg p-6 border-2 border-main-accent-var animate-on-scroll" data-animate-section="skills">
-                            <h4 class="text-xl font-bold mb-4 text-main-accent-var font-heading" id="soft-skills-heading" data-normal-text="Soft Skills" data-cyber-text="INTER_PERSONAL_COMM" data-minimalist-text="Soft Skills">Soft Skills</h4>
-                            <ul class="list-disc list-inside text-primary-var font-mono space-y-2 ml-4" id="soft-skills-list">
-                                <li data-normal-text="Excellent Communication" data-cyber-text="EXCELLENT_COMMUNICATION_SKILLS" data-minimalist-text="Communication">Excellent Communication</li>
-                                <li data-normal-text="Strong Team Player" data-cyber-text="STRONG_TEAM_COLLABORATION" data-minimalist-text="Teamwork">Strong Team Player</li>
-                                <li data-normal-text="Active Problem Solving" data-cyber-text="ADAPTIVE_PROBLEM_SOLVING" data-minimalist-text="Problem Solving">Active Problem Solving</li>
-                                <li data-normal-text="Strong Critical Thinking" data-cyber-text="CRITICAL_THINKING_ALGORITHMS" data-minimalist-text="Critical Thinking">Strong Critical Thinking</li>
-                                <li data-normal-text="Effective Multitasker" data-cyber-text="EFFECTIVE_MULTITASK_CAPACITY" data-minimalist-text="Multitasking">Effective Multitasker</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+      <div class="exp-item reveal" style="transition-delay:.18s">
+        <div class="exp-meta">
+          <div class="exp-logo-wrap" style="padding:4px 12px;height:34px"><svg width="156" height="24" viewBox="0 0 156 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g opacity=".9"><!-- Hex: flat left/right, angled top/bottom --><path d="M4 12L9 4h10l5 8-5 8H9L4 12Z" stroke="white" stroke-width="1.6" stroke-linejoin="round" fill="none"/><!-- Angular M inside hex --><path d="M9.5 17V9.5l3.5 4.5 3.5-4.5V17" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><!-- MIDWESTERN text --><text x="30" y="17" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="white">MIDWESTERN</text></g></svg></div>
+          <span class="exp-date">Apr 2022 &mdash; Aug 2023</span>
+          <div class="exp-co">Midwestern Interactive</div>
+          <span class="exp-badge badge-past">Previous</span>
+        </div>
+        <div>
+          <div class="exp-role">iOS Lead Developer</div>
+          <ul class="exp-bullets">
+            <li>Sole iOS developer &mdash; led architecture, security hardening, and feature releases for production mobile apps.</li>
+            <li>Tracked down memory leaks, threading bugs, and API vulnerabilities to make apps noticeably more stable and secure.</li>
+            <li>Profiled memory in Xcode Instruments to find root causes, cutting overall app crash rates by 40%.</li>
+            <li>Collaborated with QA and backend engineers on code reviews and rapid hotfixes for production API bugs.</li>
+          </ul>
+        </div>
+      </div>
 
-        <!-- Certificates & Achievements Section -->
-        <section id="certificates" class="py-20 bg-dark-var text-primary-var text-center px-4 border-t-2 border-secondary-accent-var">
-            <div class="container mx-auto max-w-6xl">
-                <h2 class="text-4xl md:text-5xl font-bold mb-12 text-secondary-accent-var theme-text-secondary-accent font-heading" id="certs-heading" data-normal-text="Certificates & Achievements" data-cyber-text="CERTIFICATION // REGISTRY" data-minimalist-text="Certificates">Certificates & Achievements</h2>
-                <div class="horizontal-timeline-container">
-                    <!-- Timeline Items Container -->
-                    <div class="horizontal-timeline-items" data-animate-section="certificates">
-                        <!-- Horizontal Timeline Line (now inside items container) -->
-                        <div class="horizontal-timeline-line"></div>
+    </div>
+  </div>
+</section>
 
-                        <div class="timeline-h-item">
-                            <div class="branch-line"></div>
-                            <div class="branch-dot"></div>
-                            <h3 class="text-xl font-bold text-main-accent-var mb-2 font-heading" data-normal-text="iOS Development"
-                                data-cyber-text="IOS_DEVELOPMENT" data-minimalist-text="iOS Development">iOS Development</h3>
-                            <p class="text-sm text-secondary-var mb-1 font-mono">ISSUED BY: <span class="font-semibold text-primary-var"
-                                    data-normal-text="Credly" data-cyber-text="DEV_MOUNTAIN" data-minimalist-text="Credly">Credly</span></p>
-                            <p class="text-xs text-secondary-var mb-2 font-mono" data-normal-text="DATE: February 2022"
-                                data-cyber-text="DATE: February 2022" data-minimalist-text="February 2022">DATE: February 2022</p>
-                            <a href="#" target="_blank"
-                                class="text-highlight-var hover:text-main-accent-var font-semibold text-sm transition duration-300 ease-in-out font-mono"
-                                data-normal-text="View Credential &rarr;" data-cyber-text="ACCESS_CREDENTIAL &rarr;"
-                                data-minimalist-text="View Credential">
-                                View Credential &rarr;
-                            </a>
-                        </div>
-                        
-                        <div class="timeline-h-item">
-                            <div class="branch-line"></div>
-                            <div class="branch-dot"></div>
-                            <h3 class="text-xl font-bold text-main-accent-var mb-2 font-heading" data-normal-text="CompTIA ITF+"
-                                data-cyber-text="COMPTIA_ITF+" data-minimalist-text="CompTIA ITF+">CompTIA ITF+</h3>
-                            <p class="text-sm text-secondary-var mb-1 font-mono">ISSUED BY: <span class="font-semibold text-primary-var"
-                                    data-normal-text="Credly" data-cyber-text="COMPTIA" data-minimalist-text="Credly">Credly</span></p>
-                            <p class="text-xs text-secondary-var mb-2 font-mono" data-normal-text="DATE: August 2024"
-                                data-cyber-text="DATE: August 2024" data-minimalist-text="August 2024">DATE: August 2024</p>
-                            <a href="#" target="_blank"
-                                class="text-highlight-var hover:text-main-accent-var font-semibold text-sm transition duration-300 ease-in-out font-mono"
-                                data-normal-text="View Credential &rarr;" data-cyber-text="ACCESS_CREDENTIAL &rarr;"
-                                data-minimalist-text="View Credential">
-                                View Credential &rarr;
-                            </a>
-                        </div>
-                        
-                        <div class="timeline-h-item">
-                            <div class="branch-line"></div>
-                            <div class="branch-dot"></div>
-                            <h3 class="text-xl font-bold text-main-accent-var mb-2 font-heading" data-normal-text="CCNA: Intro to Networks"
-                                data-cyber-text="CCNA: INTRO_NETWORKS" data-minimalist-text="CCNA: Intro to Networks">CCNA: Introduction to
-                                Networks</h3>
-                            <p class="text-sm text-secondary-var mb-1 font-mono">ISSUED BY: <span class="font-semibold text-primary-var"
-                                    data-normal-text="Credly" data-cyber-text="CISCO" data-minimalist-text="Credly">Credly</span></p>
-                            <p class="text-xs text-secondary-var mb-2 font-mono" data-normal-text="DATE: October 2024"
-                                data-cyber-text="DATE: October 2024" data-minimalist-text="October 2024">DATE: October 2024</p>
-                            <a href="#" target="_blank"
-                                class="text-highlight-var hover:text-main-accent-var font-semibold text-sm transition duration-300 ease-in-out font-mono"
-                                data-normal-text="View Credential &rarr;" data-cyber-text="ACCESS_CREDENTIAL &rarr;"
-                                data-minimalist-text="View Credential">
-                                View Credential &rarr;
-                            </a>
-                        </div>
-                        
-                        <div class="timeline-h-item">
-                            <div class="branch-line"></div>
-                            <div class="branch-dot"></div>
-                            <h3 class="text-xl font-bold text-main-accent-var mb-2 font-heading" data-normal-text="CompTIA A+"
-                                data-cyber-text="COMPTIA_A+" data-minimalist-text="CompTIA A+">CompTIA A+</h3>
-                            <p class="text-sm text-secondary-var mb-1 font-mono">ISSUED BY: <span class="font-semibold text-primary-var"
-                                    data-normal-text="Credly" data-cyber-text="COMPTIA" data-minimalist-text="Credly">Credly</span></p>
-                            <p class="text-xs text-secondary-var mb-2 font-mono" data-normal-text="DATE: December 2024"
-                                data-cyber-text="DATE: December 2024" data-minimalist-text="December 2024">DATE: December 2024</p>
-                            <a href="#" target="_blank"
-                                class="text-highlight-var hover:text-main-accent-var font-semibold text-sm transition duration-300 ease-in-out font-mono"
-                                data-normal-text="View Credential &rarr;" data-cyber-text="ACCESS_CREDENTIAL &rarr;"
-                                data-minimalist-text="View Credential">
-                                View Credential &rarr;
-                            </a>
-                        </div>
-                        
-                        <div class="timeline-h-item">
-                            <div class="branch-line"></div>
-                            <div class="branch-dot"></div>
-                            <h3 class="text-xl font-bold text-main-accent-var mb-2 font-heading" data-normal-text="CompTIA Network+"
-                                data-cyber-text="COMPTIA_NETWORK+" data-minimalist-text="CompTIA Network+">CompTIA Network+</h3>
-                            <p class="text-sm text-secondary-var mb-1 font-mono">ISSUED BY: <span class="font-semibold text-primary-var"
-                                    data-normal-text="Credly" data-cyber-text="COMPTIA" data-minimalist-text="Credly">Credly</span></p>
-                            <p class="text-xs text-secondary-var mb-2 font-mono" data-normal-text="DATE: February 2025"
-                                data-cyber-text="DATE: February 2025" data-minimalist-text="February 2025">DATE: February 2025</p>
-                            <a href="#" target="_blank"
-                                class="text-highlight-var hover:text-main-accent-var font-semibold text-sm transition duration-300 ease-in-out font-mono"
-                                data-normal-text="View Credential &rarr;" data-cyber-text="ACCESS_CREDENTIAL &rarr;"
-                                data-minimalist-text="View Credential">
-                                View Credential &rarr;
-                            </a>
-                        </div>
-                        
-                        <div class="timeline-h-item">
-                            <div class="branch-line"></div>
-                            <div class="branch-dot"></div>
-                            <h3 class="text-xl font-bold text-main-accent-var mb-2 font-heading" data-normal-text="CompTIA Security+"
-                                data-cyber-text="COMPTIA_SECURITY+" data-minimalist-text="CompTIA Security+">CompTIA Security+</h3>
-                            <p class="text-sm text-secondary-var mb-1 font-mono">ISSUED BY: <span class="font-semibold text-primary-var"
-                                    data-normal-text="Credly" data-cyber-text="COMPTIA" data-minimalist-text="Credly">Credly</span></p>
-                            <p class="text-xs text-secondary-var mb-2 font-mono" data-normal-text="DATE: March 2025"
-                                data-cyber-text="DATE: March 2025" data-minimalist-text="March 2025">DATE: March 2025</p>
-                            <a href="#" target="_blank"
-                                class="text-highlight-var hover:text-main-accent-var font-semibold text-sm transition duration-300 ease-in-out font-mono"
-                                data-normal-text="View Credential &rarr;" data-cyber-text="ACCESS_CREDENTIAL &rarr;"
-                                data-minimalist-text="View Credential">
-                                View Credential &rarr;
-                            </a>
-                        </div>
-                        
-                        <div class="timeline-h-item">
-                            <div class="branch-line"></div>
-                            <div class="branch-dot"></div>
-                            <h3 class="text-xl font-bold text-main-accent-var mb-2 font-heading"
-                                data-normal-text="CompTIA IT Operations Specialist (CIOS)" data-cyber-text="COMPTIA_CIOS"
-                                data-minimalist-text="CompTIA CIOS">CompTIA IT Operations Specialist (CIOS)</h3>
-                            <p class="text-sm text-secondary-var mb-1 font-mono">ISSUED BY: <span class="font-semibold text-primary-var"
-                                    data-normal-text="Credly" data-cyber-text="COMPTIA" data-minimalist-text="Credly">Credly</span></p>
-                            <p class="text-xs text-secondary-var mb-2 font-mono" data-normal-text="DATE: March 2025"
-                                data-cyber-text="DATE: March 2025" data-minimalist-text="March 2025">DATE: March 2025</p>
-                            <a href="#" target="_blank"
-                                class="text-highlight-var hover:text-main-accent-var font-semibold text-sm transition duration-300 ease-in-out font-mono"
-                                data-normal-text="View Credential &rarr;" data-cyber-text="ACCESS_CREDENTIAL &rarr;"
-                                data-minimalist-text="View Credential">
-                                View Credential &rarr;
-                            </a>
-                        </div>
-                        
-                        <div class="timeline-h-item">
-                            <div class="branch-line"></div>
-                            <div class="branch-dot"></div>
-                            <h3 class="text-xl font-bold text-main-accent-var mb-2 font-heading"
-                                data-normal-text="CompTIA Secure Infrastructure Specialist (CSIS)" data-cyber-text="COMPTIA_CSIS"
-                                data-minimalist-text="CompTIA CSIS">CompTIA Secure Infrastructure Specialist (CSIS)</h3>
-                            <p class="text-sm text-secondary-var mb-1 font-mono">ISSUED BY: <span class="font-semibold text-primary-var"
-                                    data-normal-text="Credly" data-cyber-text="COMPTIA" data-minimalist-text="Credly">Credly</span></p>
-                            <p class="text-xs text-secondary-var mb-2 font-mono" data-normal-text="DATE: March 2025"
-                                data-cyber-text="DATE: March 2025" data-minimalist-text="March 2025">DATE: March 2025</p>
-                            <a href="#" target="_blank"
-                                class="text-highlight-var hover:text-main-accent-var font-semibold text-sm transition duration-300 ease-in-out font-mono"
-                                data-normal-text="View Credential &rarr;" data-cyber-text="ACCESS_CREDENTIAL &rarr;"
-                                data-minimalist-text="View Credential">
-                                View Credential &rarr;
-                            </a>
-                        </div>
+<!-- ══ SKILLS ══ -->
+<section id="skills">
+  <div class="container">
+    <div class="skills-intro reveal">
+      <p class="section-eyebrow">Skills</p>
+      <h2 class="section-hed">The full<br>technical picture.</h2>
+    </div>
+    <div class="skill-tiles">
 
-                        <div class="timeline-h-item">
-                            <div class="branch-line"></div>
-                            <div class="branch-dot"></div>
-                            <h3 class="text-xl font-bold text-main-accent-var mb-2 font-heading" data-normal-text="AWS Cloud Practitioner"
-                                data-cyber-text="AWS CLOUD_PRACTITIONER" data-minimalist-text="AWS Cloud Practitioner">AWS Certified Cloud
-                                Practitioner</h3>
-                            <p class="text-sm text-secondary-var mb-1 font-mono">ISSUED BY: <span class="font-semibold text-primary-var"
-                                    data-normal-text="Credly" data-cyber-text="AWS" data-minimalist-text="Credly">Credly</span></p>
-                            <p class="text-xs text-secondary-var mb-2 font-mono" data-normal-text="DATE: April 2024"
-                                data-cyber-text="DATE: April 2024" data-minimalist-text="April 2024">DATE: April 2024</p>
-                            <a href="#" target="_blank"
-                                class="text-highlight-var hover:text-main-accent-var font-semibold text-sm transition duration-300 ease-in-out font-mono"
-                                data-normal-text="View Credential &rarr;" data-cyber-text="ACCESS_CREDENTIAL &rarr;"
-                                data-minimalist-text="View Credential">
-                                View Credential &rarr;
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+      <div class="skill-tile reveal" style="transition-delay:.05s">
+        <div class="skill-tile-icon">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <div class="skill-tile-name">Data Center &amp; Hardware</div>
+        <div class="skill-tile-list">Rack &amp; stack &middot; Fiber &amp; copper cabling &middot; Break/fix &middot; Liquid cooling &middot; Thermal &amp; power monitoring &middot; Asset tracking</div>
+      </div>
 
-        <!-- Projects Section -->
-        <section id="projects" class="py-20 bg-medium-var text-primary-var text-center px-4 border-t-2 border-main-accent-var">
-            <div class="container mx-auto max-w-6xl">
-                <h2 class="text-4xl md:text-5xl font-bold mb-12 text-main-accent-var theme-text-main font-heading" id="projects-heading" data-normal-text="My Projects" data-cyber-text="PROJECT_FILES // DATABASE" data-minimalist-text="Projects">My Projects</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10" data-animate-section="projects">
-                    <!-- Project Card 1 -->
-                    <div class="project-card bg-light-var rounded-xl shadow-lg p-7 text-left transform hover:scale-105 transition duration-300 ease-in-out hover:shadow-2xl border-2 border-main-accent-var animate-on-scroll">
-                        <img src="https://placehold.co/600x400/1a202c/3b82f6?text=CYBER_PROJECT" alt="Project 1 Thumbnail" class="rounded-lg mb-6 w-full h-48 object-cover shadow-md border border-main-accent-var" id="project1-img">
-                        <h3 class="text-2xl font-bold text-secondary-accent-var mb-3 font-heading" data-normal-text="Threat Detection System" data-cyber-text="THREAT_DETECTION_SYSTEM" data-minimalist-text="Threat Detection System">Threat Detection System</h3>
-                        <p class="text-secondary-var leading-relaxed mb-4 font-mono" data-normal-text="> Developed a real-time threat detection system using Python and machine learning to identify anomalous network behavior." data-cyber-text="> DEVELOPED A REAL-TIME THREAT DETECTION SYSTEM USING PYTHON AND MACHINE_LEARNING TO IDENTIFY ANOMALOUS NETWORK_BEHAVIOR." data-minimalist-text="Developed a real-time threat detection system using Python and machine learning to identify anomalous network behavior.">> Developed a real-time threat detection system using Python and machine learning to identify anomalous network behavior.</p>
-                        <a href="#" class="inline-block text-highlight-var hover:text-main-accent-var font-semibold text-lg transition duration-300 ease-in-out font-mono" data-normal-text="view_details() &rarr;" data-cyber-text="ACCESS_DETAILS() &rarr;" data-minimalist-text="View Details">
-                            view_details() &rarr;
-                        </a>
-                    </div>
+      <div class="skill-tile reveal" style="transition-delay:.08s">
+        <div class="skill-tile-icon">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+        <div class="skill-tile-name">Networking &amp; Enterprise</div>
+        <div class="skill-tile-list">Cisco Meraki &middot; Datto RMM &middot; IT Glue &middot; PowerShell &middot; Wireshark &middot; TCP/IP &middot; VLANs &middot; IPsec VPNs</div>
+      </div>
 
-                    <!-- Project Card 2 -->
-                    <div class="project-card bg-light-var rounded-xl shadow-lg p-7 text-left transform hover:scale-105 transition duration-300 ease-in-out hover:shadow-2xl border-2 border-main-accent-var animate-on-scroll">
-                        <img src="https://placehold.co/600x400/1a202c/3b82f6?text=IOS_APP" alt="Project 2 Thumbnail" class="rounded-lg mb-6 w-full h-48 object-cover shadow-md border border-main-accent-var" id="project2-img">
-                        <h3 class="text-2xl font-bold text-secondary-accent-var mb-3 font-heading" data-normal-text="Secure Messaging iOS App" data-cyber-text="SECURE_MESSAGING_IOS_APP" data-minimalist-text="Secure Messaging App">Secure Messaging iOS App</h3>
-                        <p class="text-secondary-var leading-relaxed mb-4 font-mono" data-normal-text="> An iOS application built with Swift, implementing end-to-end encryption for secure communication." data-cyber-text="> AN IOS_APPLICATION BUILT WITH SWIFT, IMPLEMENTING END-TO-END_ENCRYPTION FOR SECURE_COMMUNICATION." data-minimalist-text="An iOS application built with Swift, implementing end-to-end encryption for secure communication.">> An iOS application built with Swift, implementing end-to-end encryption for secure communication.</p>
-                        <a href="#" class="inline-block text-highlight-var hover:text-main-accent-var font-semibold text-lg transition duration-300 ease-in-out font-mono" data-normal-text="view_details() &rarr;" data-cyber-text="ACCESS_DETAILS() &rarr;" data-minimalist-text="View Details">
-                            view_details() &rarr;
-                        </a>
-                    </div>
+      <div class="skill-tile reveal" style="transition-delay:.11s">
+        <div class="skill-tile-icon">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+        </div>
+        <div class="skill-tile-name">Operating Systems</div>
+        <div class="skill-tile-list">Ubuntu &middot; Kali Linux &middot; CachyOS &middot; Windows Server &middot; Windows 10/11 &middot; macOS</div>
+      </div>
 
-                    <!-- Project Card 3 -->
-                    <div class="project-card bg-light-var rounded-xl shadow-lg p-7 text-left transform hover:scale-105 transition duration-300 ease-in-out hover:shadow-2xl border-2 border-main-accent-var animate-on-scroll">
-                        <img src="https://placehold.co/600x400/1a202c/3b82f6?text=PENTEST_TOOL" alt="Project 3 Thumbnail" class="rounded-lg mb-6 w-full h-48 object-cover shadow-md border border-main-accent-var" id="project3-img">
-                        <h3 class="text-2xl font-bold text-secondary-accent-var mb-3 font-heading" data-normal-text="Vulnerability Assessment Portal" data-cyber-text="VULNERABILITY_ASSESSMENT_PORTAL" data-minimalist-text="Vulnerability Assessment Portal">Vulnerability Assessment Portal</h3>
-                        <p class="text-secondary-var leading-relaxed mb-4 font-mono" data-normal-text="> A web-based portal to automate and visualize vulnerability scan results for small businesses." data-cyber-text="> A WEB-BASED_PORTAL TO AUTOMATE AND VISUALIZE VULNERABILITY_SCAN_RESULTS FOR SMALL_BUSINESS_ENTITIES." data-minimalist-text="A web-based portal to automate and visualize vulnerability scan results for small businesses.">> A web-based portal to automate and visualize vulnerability scan results for small businesses.</p>
-                        <a href="#" class="inline-block text-highlight-var hover:text-main-accent-var font-semibold text-lg transition duration-300 ease-in-out font-mono" data-normal-text="view_details() &rarr;" data-cyber-text="ACCESS_DETAILS() &rarr;" data-minimalist-text="View Details">
-                            view_details() &rarr;
-                        </a>
-                    </div>
-                </div>
-                <div class="mt-12">
-                    <a href="#" class="inline-block theme-btn font-mono" id="all-projects-button"
-                    data-normal-text="VIEW ALL PROJECTS &rarr;" data-cyber-text="VIEW_ALL_INSIGHTS &rarr;" data-minimalist-text="View All Projects">
-                        VIEW ALL PROJECTS &rarr;
-                    </a>
-                </div>
-            </div>
-        </section>
+      <div class="skill-tile reveal" style="transition-delay:.14s">
+        <div class="skill-tile-icon">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        </div>
+        <div class="skill-tile-name">Development &amp; Scripting</div>
+        <div class="skill-tile-list">JavaScript &middot; Python &middot; PowerShell &middot; Bash &middot; Swift &middot; SwiftUI &middot; Objective-C &middot; Git &middot; Xcode</div>
+      </div>
 
-        <!-- Experience Section -->
-        <section id="experience" class="py-20 bg-dark-var text-primary-var text-center px-4 border-t-2 border-main-accent-var">
-            <div class="container mx-auto max-w-6xl">
-                <h2 class="text-4xl md:text-5xl font-bold mb-12 text-main-accent-var theme-text-main font-heading" id="experience-heading" data-normal-text="Experience //" data-cyber-text="EXPERIENCE // RECORD" data-minimalist-text="Experience">Experience //</h2>
-                <div class="bg-medium-var rounded-xl shadow-lg p-8 border-2 border-secondary-accent-var max-w-4xl mx-auto animate-on-scroll" data-animate-section="experience">
-                    <h3 class="text-2xl font-bold text-secondary-accent-var mb-4 font-heading" id="job-title" data-normal-text="iOS Developer | Midwestern Interactive" data-cyber-text="IOS_DEVELOPER | MIDWESTERN_INTERACTIVE" data-minimalist-text="iOS Developer | Midwestern Interactive">iOS Developer | Midwestern Interactive</h3>
-                    <p class="text-lg text-secondary-var mb-6 font-mono" id="job-duration" data-normal-text="Joplin, Missouri | 04/2022 – 08/2023" data-cyber-text="JOPLIN, MISSOURI | 04/2022 – 08/2023" data-minimalist-text="Joplin, MO | 2022-2023">Joplin, Missouri | 04/2022 – 08/2023</p>
-                    <ul class="list-disc list-inside text-primary-var font-mono space-y-3 ml-4" id="job-description-list">
-                        <li data-normal-text="> Conducted thorough investigations into critical application vulnerabilities, including memory leaks and iOS compatibility issues, replicating incident response procedures by rapidly identifying root causes and implementing effective solutions to minimize app downtime and prevent potential breaches." data-cyber-text="> CONDUCTED THOROUGH INVESTIGATIONS INTO CRITICAL_APPLICATION_VULNERABILITIES, INCLUDING MEMORY_LEAKS AND IOS_COMPATIBILITY_ISSUES, REPLICATING INCIDENT_RESPONSE_PROCEDURES BY RAPIDLY IDENTIFYING ROOT_CAUSES AND IMPLEMENTING EFFECTIVE_SOLUTIONS TO MINIMIZE APP_DOWNTIME AND PREVENT POTENTIAL_BREACHES." data-minimalist-text="Conducted investigations into application vulnerabilities (memory leaks, iOS compatibility), identifying root causes and implementing solutions.">> Conducted thorough investigations into critical application vulnerabilities, including memory leaks and iOS compatibility issues, replicating incident response procedures by rapidly identifying root causes and implementing effective solutions to minimize app downtime and prevent potential breaches.</li>
-                        <li data-normal-text="> Effectively communicated complex technical concepts to diverse groups including end-users, management, and cross-functional teams. Ensuring clear understanding and fostering positive working relationships." data-cyber-text="> EFFECTIVELY COMMUNICATED COMPLEX_TECHNICAL_CONCEPTS TO DIVERSE_GROUPS INCLUDING END-USERS, MANAGEMENT, AND CROSS-FUNCTIONAL_TEAMS. ENSURING CLEAR_UNDERSTANDING AND FOSTERING POSITIVE_WORKING_RELATIONSHIPS." data-minimalist-text="Communicated complex technical concepts effectively to diverse groups, fostering positive working relationships.">> Effectively communicated complex technical concepts to diverse groups including end-users, management, and cross-functional teams. Ensuring clear understanding and fostering positive working relationships.</li>
-                        <li data-normal-text="> Performed in-depth analysis of data flow from diverse APIs, implementing robust error handling and input validation techniques to safeguard sensitive data, further enhanced security by separating API functionality from API keys to prevent single point of failure and potential key compromise." data-cyber-text="> PERFORMED IN-DEPTH ANALYSIS OF DATA_FLOW FROM DIVERSE_APIS, IMPLEMENTING ROBUST_ERROR_HANDLING AND INPUT_VALIDATION_TECHNIQUES TO SAFEGUARD SENSITIVE_DATA, FURTHER ENHANCED_SECURITY BY SEPARATING API_FUNCTIONALITY FROM API_KEYS TO PREVENT SINGLE_POINT_OF_FAILURE AND POTENTIAL_KEY_COMPROMISE." data-minimalist-text="Analyzed API data flow, implemented error handling and validation, and enhanced security by separating API functionality from keys.">> Performed in-depth analysis of data flow from diverse APIs, implementing robust error handling and input validation techniques to safeguard sensitive data, further enhanced security by separating API functionality from API keys to prevent single point of failure and potential key compromise.</li>
-                        <li data-normal-text="> Diagnosed and resolved application crashes by analyzing memory profiles and application logs. Utilizing debugging tools and techniques to identify root causes and patterns of failure." data-cyber-text="> DIAGNOSED AND RESOLVED APPLICATION_CRASHES BY ANALYZING MEMORY_PROFILES AND APPLICATION_LOGS. UTILIZING DEBUGGING_TOOLS AND TECHNIQUES TO IDENTIFY ROOT_CAUSES AND PATTERNS_OF_FAILURE." data-minimalist-text="Diagnosed and resolved application crashes by analyzing memory profiles and logs.">> Diagnosed and resolved application crashes by analyzing memory profiles and application logs. Utilizing debugging tools and techniques to identify root causes and patterns of failure.</li>
-                        <li data-normal-text="> Proactively identified and resolved performance bottlenecks, significantly improving application responsiveness and stability." data-cyber-text="> PROACTIVELY IDENTIFIED AND RESOLVED PERFORMANCE_BOTTLENECKS, SIGNIFICANTLY IMPROVING APPLICATION_RESPONSIVENESS AND STABILITY." data-minimalist-text="Proactively identified and resolved performance bottlenecks, improving app responsiveness and stability.">> Proactively identified and resolved performance bottlenecks, significantly improving application responsiveness and stability.</li>
-                        <li data-normal-text="> Addressed compatibility challenges with iOS updates by conducting comprehensive codebase reviews, identifying and remediating deprecated functions, and ensuring seamless compatibility." data-cyber-text="> ADDRESSED COMPATIBILITY_CHALLENGES WITH IOS_UPDATES BY CONDUCTING COMPREHENSIVE_CODEBASE_REVIEWS, IDENTIFYING AND REMEDIATING DEPRECATED_FUNCTIONS, AND ENSURING SEAMLESS_COMPATIBILITY." data-minimalist-text="Addressed iOS update compatibility challenges through codebase reviews and remediation.">> Addressed compatibility challenges with iOS updates by conducting comprehensive codebase reviews, identifying and remediating deprecated functions, and ensuring seamless compatibility.</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
+    </div>
+  </div>
+</section>
+<!-- ══ CERTIFICATIONS ══ -->
+<section id="certifications">
+  <div class="container">
+    <div class="certs-intro reveal">
+      <p class="section-eyebrow">Certifications</p>
+      <h2 class="section-hed">Credentials<br>that back it up.</h2>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card reveal" style="transition-delay:.05s">
+        <div class="cert-icon-wrap"><img src="https://images.credly.com/size/340x340/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob" alt="CompTIA Security+" class="cert-badge-img" loading="lazy"></div>
+        <div class="cert-name">CompTIA Security+</div>
+        <div class="cert-org">CompTIA</div>
+        <div class="cert-date">Issued 03/2025</div>
+      </div>
+      <div class="cert-card reveal" style="transition-delay:.09s">
+        <div class="cert-icon-wrap"><img src="https://images.credly.com/size/340x340/images/c70ba73e-3c8a-46fa-9d60-4a9af94ad662/blob" alt="CompTIA Network+" class="cert-badge-img" loading="lazy"></div>
+        <div class="cert-name">CompTIA Network+</div>
+        <div class="cert-org">CompTIA</div>
+        <div class="cert-date">Issued 02/2025</div>
+      </div>
+      <div class="cert-card reveal" style="transition-delay:.13s">
+        <div class="cert-icon-wrap"><img src="https://images.credly.com/size/340x340/images/f6d62c5d-1e1d-4de6-92ee-8dc8c80b1c7b/blob" alt="CompTIA A+" class="cert-badge-img" loading="lazy"></div>
+        <div class="cert-name">CompTIA A+ &amp; ITF+</div>
+        <div class="cert-org">CompTIA</div>
+        <div class="cert-date">12/2024 &amp; 08/2024</div>
+      </div>
+      <div class="cert-card reveal" style="transition-delay:.17s">
+        <div class="cert-icon-wrap"><img src="https://images.credly.com/size/340x340/images/70d71df5-f3dc-4380-9b9d-f22513a70417/CCNAITN__1_.png" alt="Cisco CCNA" class="cert-badge-img" loading="lazy"></div>
+        <div class="cert-name">CCNA: Intro to Networking</div>
+        <div class="cert-org">Cisco</div>
+        <div class="cert-date">Issued 10/2024</div>
+      </div>
+      <div class="cert-card reveal" style="transition-delay:.21s">
+        <div class="cert-icon-wrap"><img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" alt="AWS Cloud Practitioner" class="cert-badge-img" loading="lazy"></div>
+        <div class="cert-name">AWS Cloud Practitioner</div>
+        <div class="cert-org">Amazon Web Services</div>
+        <div class="cert-date">Issued 04/2024</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-        <!-- Blog Snippets Section -->
-        <section id="blog" class="py-20 bg-medium-var text-primary-var text-center px-4 border-t-2 border-main-accent-var">
-            <div class="container mx-auto max-w-6xl">
-                <h2 class="text-4xl md:text-5xl font-bold mb-12 text-secondary-accent-var theme-text-secondary-accent font-heading" id="blog-heading" data-normal-text="Latest Insights" data-cyber-text="INSIGHT_STREAM // DATALOG" data-minimalist-text="Insights">Latest Insights</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10" data-animate-section="blog">
-                    <!-- Blog Post Snippet 1 -->
-                    <div class="blog-card bg-light-var rounded-xl shadow-lg p-7 text-left transform hover:scale-105 transition duration-300 ease-in-out hover:shadow-2xl border-2 border-main-accent-var animate-on-scroll">
-                        <img src="https://placehold.co/600x300/1a202c/3b82f6?text=MOBILE_SECURITY" alt="Blog Post 1 Thumbnail" class="rounded-lg mb-6 w-full h-40 object-cover shadow-md border border-main-accent-var" id="blog1-img">
-                        <h3 class="text-2xl font-bold text-main-accent-var mb-3 font-heading" data-normal-text="The Future of Mobile Security" data-cyber-text="THE_FUTURE_OF_MOBILE_SECURITY" data-minimalist-text="Future of Mobile Security">The Future of Mobile Security</h3>
-                        <p class="text-secondary-var leading-relaxed mb-4 font-mono" data-normal-text="> Exploring emerging threats and proactive defense strategies for mobile applications in a connected world." data-cyber-text="> EXPLORING EMERGING_THREATS AND PROACTIVE_DEFENSE_STRATEGIES FOR MOBILE_APPLICATIONS IN A CONNECTED_WORLD." data-minimalist-text="Exploring emerging threats and proactive defense strategies for mobile applications.">> Exploring emerging threats and proactive defense strategies for mobile applications in a connected world.</p>
-                        <a href="#" target="_blank" class="inline-block text-highlight-var hover:text-main-accent-var font-semibold text-lg transition duration-300 ease-in-out font-mono" data-normal-text="read_more() &rarr;" data-cyber-text="READ_MORE() &rarr;" data-minimalist-text="Read More">
-                            read_more() &rarr;
-                        </a>
-                    </div>
+<!-- ══ EDUCATION ══ -->
+<section id="education">
+  <div class="container">
+    <div class="reveal" style="margin-bottom:64px">
+      <p class="section-eyebrow">Education &amp; Community</p>
+      <h2 class="section-hed">Always<br>learning.</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal" style="transition-delay:.05s">
+        <div class="edu-type">Education</div>
+        <div class="edu-title">Certificate of Completion, Cybersecurity</div>
+        <div class="edu-org">Davis Technical College</div>
+        <div class="edu-date">Aug 2024 &ndash; Apr 2025</div>
+        <div class="edu-desc">Network Security Fundamentals &middot; Ethical Hacking &amp; Pen Testing &middot; Incident Response &amp; Forensics &middot; Security Operations &middot; Cloud Security</div>
+        <div class="edu-gpa">GPA 3.87 &nbsp;&middot;&nbsp; NTHS Honors</div>
+      </div>
+      <div class="edu-card reveal" style="transition-delay:.09s">
+        <div class="edu-type">Mentor</div>
+        <div class="edu-title">Student Mentor</div>
+        <div class="edu-org">Davis Technical College</div>
+        <div class="edu-date">During Enrollment</div>
+        <div class="edu-desc">Mentored peers through hands-on networking and cybersecurity labs, breaking down subnetting, TCP/IP, and troubleshooting scenarios.</div>
+      </div>
+      <div class="edu-card reveal" style="transition-delay:.13s">
+        <div class="edu-type">Volunteer</div>
+        <div class="edu-title">Volunteer Technician</div>
+        <div class="edu-org">Free Geek</div>
+        <div class="edu-date">2015 &ndash; 2017</div>
+        <div class="edu-desc">Decommissioned donated PCs, tested salvaged hardware, and built functional desktop systems from recovered parts for the community.</div>
+      </div>
+    </div>
+  </div>
+</section>
 
-                    <!-- Blog Post Snippet 2 -->
-                    <div class="blog-card bg-light-var rounded-xl shadow-lg p-7 text-left transform hover:scale-105 transition duration-300 ease-in-out hover:shadow-2xl border-2 border-main-accent-var animate-on-scroll">
-                        <img src="https://placehold.co/600x300/1a202c/3b82f6?text=SWIFT_SECURE" alt="Blog Post 2 Thumbnail" class="rounded-lg mb-6 w-full h-40 object-cover shadow-md border border-main-accent-var" id="blog2-img">
-                        <h3 class="text-2xl font-bold text-main-accent-var mb-3 font-heading" data-normal-text="Leveraging Swift for Secure Systems" data-cyber-text="LEVERAGING_SWIFT_FOR_SECURE_SYSTEMS" data-minimalist-text="Swift for Secure Systems">Leveraging Swift for Secure Systems</h3>
-                        <p class="text-secondary-var leading-relaxed mb-4 font-mono" data-normal-text="> How Swift's design principles contribute to building more secure and robust applications beyond just iOS." data-cyber-text="> HOW SWIFT'S_DESIGN_PRINCIPLES CONTRIBUTE TO BUILDING MORE_SECURE AND ROBUST_APPLICATIONS BEYOND JUST IOS_PLATFORMS." data-minimalist-text="How Swift's design principles contribute to building more secure and robust applications.">> How Swift's design principles contribute to building more secure and robust applications beyond just iOS.</p>
-                        <a href="#" target="_blank" class="inline-block text-highlight-var hover:text-main-accent-var font-semibold text-lg transition duration-300 ease-in-out font-mono" data-normal-text="read_more() &rarr;" data-cyber-text="READ_MORE() &rarr;" data-minimalist-text="Read More">
-                            read_more() &rarr;
-                        </a>
-                    </div>
+<!-- ══ CONTACT ══ -->
+<section id="contact">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="contact-hed">
+        Let&rsquo;s<br>
+        <span class="gradient-text">build</span><br>
+        something.
+      </h2>
+      <p class="contact-sub">Open to new roles, collaborations, and interesting problems worth solving.</p>
+      <div class="contact-row">
+        <a href="mailto:Delstunmccray@gmail.com" class="c-btn">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Delstunmccray@gmail.com
+        </a>
+        <a href="tel:+19713239404" class="c-btn">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.57a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +1 (971) 323-9404
+        </a>
+        <span class="c-btn">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Las Vegas, NV
+        </span>
+      </div>
+    </div>
+    <div class="footer">
+      <span class="footer-name">Delstun McCray</span>
+      <span class="footer-note">Built from scratch &middot; 2026</span>
+    </div>
+  </div>
+</section>
 
-                    <!-- Blog Post Snippet 3 -->
-                    <div class="blog-card bg-light-var rounded-xl shadow-lg p-7 text-left transform hover:scale-105 transition duration-300 ease-in-out hover:shadow-2xl border-2 border-main-accent-var animate-on-scroll">
-                        <img src="https://placehold.co/600x300/1a202c/3b82f6?text=ZERO_DAY" alt="Blog Post 3 Thumbnail" class="rounded-lg mb-6 w-full h-40 object-cover shadow-md border border-main-accent-var" id="blog3-img">
-                        <h3 class="text-2xl font-bold text-main-accent-var mb-3 font-heading" data-normal-text="Understanding Zero-Day Exploits" data-cyber-text="UNDERSTANDING_ZERO-DAY_EXPLOITS" data-minimalist-text="Understanding Zero-Day Exploits">Understanding Zero-Day Exploits</h3>
-                        <p class="text-secondary-var leading-relaxed mb-4 font-mono" data-normal-text="> A deep dive into the concept of zero-day vulnerabilities, their impact, and mitigation strategies for developers." data-cyber-text="> A DEEP_DIVE INTO THE CONCEPT OF ZERO-DAY_VULNERABILITIES, THEIR_IMPACT, AND MITIGATION_STRATEGIES FOR DEVELOPER_CYBER_DEFENSE." data-minimalist-text="A deep dive into zero-day vulnerabilities, their impact, and mitigation strategies.">> A deep dive into the concept of zero-day vulnerabilities, their impact, and mitigation strategies for developers.</p>
-                        <a href="#" target="_blank" class="inline-block text-highlight-var hover:text-main-accent-var font-semibold text-lg transition duration-300 ease-in-out font-mono" data-normal-text="read_more() &rarr;" data-cyber-text="READ_MORE() &rarr;" data-minimalist-text="Read More">
-                            read_more() &rarr;
-                        </a>
-                    </div>
-                </div>
-                <div class="mt-12">
-                    <a href="#" class="inline-block theme-btn font-mono" id="all-articles-button"
-                    data-normal-text="VIEW ALL ARTICLES &rarr;" data-cyber-text="VIEW_ALL_INSIGHTS &rarr;" data-minimalist-text="View All Articles">
-                        VIEW ALL ARTICLES &rarr;
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="py-20 bg-dark-var text-primary-var text-center px-4 border-t-2 border-secondary-accent-var">
-            <div class="container mx-auto max-w-4xl">
-                <h2 class="text-4xl md:text-5xl font-bold mb-12 text-secondary-accent-var theme-text-secondary-accent font-heading" id="contact-heading" data-normal-text="Initiate Contact //" data-cyber-text="INITIATE_COMMS_LINK //" data-minimalist-text="Contact">Initiate Contact //</h2>
-                <p class="text-lg text-secondary-var mb-8 font-mono" id="contact-intro">
-                    > I'm always keen on discussing cybersecurity challenges, iOS innovations, or exciting new projects. Let's connect!
-                </p>
-                <div class="max-w-xl mx-auto space-y-6">
-                    <!-- Contact Form Placeholder -->
-                    <form action="#" method="POST" class="bg-medium-var p-8 rounded-xl shadow-xl space-y-6 border-2 border-main-accent-var">
-                        <div>
-                            <input type="text" id="name" name="name" class="w-full p-4 rounded-lg bg-dark-var border border-secondary-var text-primary-var placeholder-secondary-var focus:ring-2 focus:ring-highlight-var focus:border-transparent transition duration-300 ease-in-out font-mono" required data-normal-placeholder="YOUR NAME" data-cyber-placeholder="INITIATE_NAME.TXT" data-minimalist-placeholder="Your Name">
-                        </div>
-                        <div>
-                            <input type="email" id="email" name="email" class="w-full p-4 rounded-lg bg-dark-var border border-secondary-var text-primary-var placeholder-secondary-var focus:ring-2 focus:ring-highlight-var focus:border-transparent transition duration-300 ease-in-out font-mono" required data-normal-placeholder="YOUR EMAIL" data-cyber-placeholder="COMMS_CHANNEL@DOMAIN.COM" data-minimalist-placeholder="Your Email">
-                        </div>
-                        <div>
-                            <textarea id="message" name="message" rows="6" class="w-full p-4 rounded-lg bg-dark-var border border-secondary-var text-primary-var placeholder-secondary-var focus:ring-2 focus:ring-highlight-var focus:border-transparent transition duration-300 ease-in-out font-mono" required data-normal-placeholder="YOUR MESSAGE..." data-cyber-placeholder="TRANSMIT_MESSAGE_HERE_..." data-minimalist-placeholder="Your Message">
-                            </textarea>
-                        </div>
-                        <button type="submit" class="w-full theme-btn font-mono" id="send-message-button"
-                        data-normal-text="SEND MESSAGE &rarr;" data-cyber-text="SEND_MESSAGE_PROTOCOL() &rarr;" data-minimalist-text="Send Message">
-                            SEND MESSAGE &rarr;
-                        </button>
-                    </form>
-                    <!-- Alternative Contact Info -->
-                    <p class="text-lg text-secondary-var pt-8 font-mono">
-                        <span id="contact-prefix" data-normal-text="OR REACH OUT DIRECTLY:" data-cyber-text="// OR ESTABLISH_DIRECT_LINK:" data-minimalist-text="Or reach out directly:">OR REACH OUT DIRECTLY:</span>
-                        <a href="mailto:delstunmccray@gmail.com" class="text-highlight-var hover:text-main-accent-var transition duration-300 ease-in-out block md:inline-block mt-2 md:mt-0" data-normal-text="delstunmccray@gmail.com" data-cyber-text="DELSTUNMCCRAY@EMAIL.COM" data-minimalist-text="delstunmccray@gmail.com">delstunmccray@gmail.com</a>
-                        <span class="mx-2 hidden md:inline-block">|</span>
-                        <a href="https://linkedin.com/in/yourprofile" target="_blank" class="text-highlight-var hover:text-main-accent-var transition duration-300 ease-in-out block md:inline-block mt-2 md:mt-0" data-normal-text="LinkedIn Profile" data-cyber-text="LINKEDIN_DATALOG" data-minimalist-text="LinkedIn">LinkedIn Profile</a>
-                        <span class="mx-2 hidden md:inline-block">|</span>
-                        <a href="https://github.com/yourusername" target="_blank" class="text-highlight-var hover:text-main-accent-var transition duration-300 ease-in-out block md:inline-block mt-2 md:mt-0" data-normal-text="GitHub Repository" data-cyber-text="GITHUB_REPOSITORY" data-minimalist-text="GitHub">GitHub Repository</a>
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Footer Section -->
-        <footer class="bg-medium-var text-secondary-var py-8 text-center px-4 border-t-2 border-main-accent-var font-mono">
-            <p id="footer-text">&copy; 2025 Delstun McCray // All Rights Reserved // End Transmission</p>
-        </footer>
-    </main>
-
-    <!-- Link to your external JavaScript file -->
-    <script src="js/script.js"></script>
-        function closemenu(){
-            sidemenu.style.right = "-200px"
-        }
-    </script>
-    <!--<script>
-        const scriptURL = 'https://script.google.com/macros/s/AKfycbyOdkZwLnGOBX5ly2rVeNQvhkjI0kejx7YqpS2FK0swZUeYIpLp2Rs_3Wy2a82IlKYf/exec'
-        const form = document.forms['submit-to-google-sheet']
-        const msg = document.getElementById("msg")
-      
-        form.addEventListener('submit', e => {
-          e.preventDefault()
-          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-            .then(response => {
-                msg.innerHTML = "Message sent successfully!"
-                setTimeout(function(){
-                    msg.innerHTML = ""
-                },5000)
-                form.reset()
-            })
-            .catch(error => console.error('Error!', error.message))
-        })
-      </script>
-      <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const header = document.getElementById("header");
-            header.classList.add("animated");
-        });
-    </script>
+<script src="script.js"></script>
 </body>
-</html> -->
+</html>
