@@ -159,7 +159,11 @@ nav.solid{
   display:flex;flex-direction:column;align-items:center;
 }
 .line1,.line2{
-  display:block;overflow:hidden;
+  display:block;
+  /* clip-path gives same visual clipping as overflow:hidden for the letter animation
+     but does NOT create a block formatting context — overflow:hidden does, and that
+     breaks -webkit-background-clip:text on the parent in iOS Safari (name goes invisible) */
+  clip-path:inset(0);
 }
 /* per-letter reveal */
 .letter{
@@ -172,8 +176,12 @@ nav.solid{
 }
 /* Navajo silver-metallic gradient on the name */
 .hero-name{
+  /* solid fallback — visible if background-clip:text fails on any mobile browser */
+  color:#cbd5e1;
   background:linear-gradient(160deg,#e2e8f0 0%,#94a3b8 35%,#cbd5e1 60%,#64748b 100%);
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  /* isolation:isolate forces a new compositing layer, fixing gradient rendering on Safari */
+  isolation:isolate;
 }
 .hero-sub{
   font-size:clamp(.9rem,2vw,1.1rem);color:var(--text2);
